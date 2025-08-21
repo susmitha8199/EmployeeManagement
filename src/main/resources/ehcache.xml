@@ -1,0 +1,13 @@
+<config xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+        xmlns='http://www.ehcache.org/v3'
+        xsi:schemaLocation="http://www.ehcache.org/v3 http://www.ehcache.org/schema/ehcache-core.xsd'">
+
+    <!-- Cache configuration for EmployeeTable -->
+    <cache alias="com.example.employeemanagement.entity.EmployeeTable">
+        <heap units="entries">1000</heap>
+        <expiry>
+            <ttl unit="minutes">30</ttl>
+        </expiry>
+    </cache>
+
+</config>
